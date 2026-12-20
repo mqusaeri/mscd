@@ -20,8 +20,8 @@
     "export:sample": "node scripts/export-sample-snapshot.mjs"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
     "@mscd/shared": "*",
     "qrcode": "1.5.4",
     "react": "^19.3.1",
